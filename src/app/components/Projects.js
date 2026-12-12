@@ -38,6 +38,75 @@ export default function Projects() {
 
   const projectsData = [
     {
+      id: "scoreline",
+      title: "Scoreline — Offline-First Sports Discovery App",
+      category: "Mobile",
+      categoryLabel: "MOBILE APPLICATION · REACT NATIVE & TYPESCRIPT",
+      description: "Cross-platform React Native (CLI) & TypeScript mobile application for discovering football clubs with offline caching, secure Keychain authentication, and animated interactions.",
+      tags: ["React Native CLI", "TypeScript", "Redux Toolkit", "React Navigation", "React Hook Form", "Zod", "Reanimated", "Keychain", "AsyncStorage", "NetInfo", "Jest"],
+      github: "https://github.com/DehamiDiv/scoreline",
+      gradient: "linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%)",
+      glyph: "⚽",
+      image: "/scoreline.jpg",
+      accent: "var(--secondary-light)",
+      details: {
+        subtitle: "Cross-Platform React Native (CLI) & TypeScript Mobile App",
+        overview: "Scoreline is a production-structured React Native mobile application built with a feature-based TypeScript architecture. Users can register and sign in securely, browse Premier League clubs from TheSportsDB API, search teams in real time, inspect club details and statistics, and manage persistent favourites—even without an internet connection.",
+        features: [
+          {
+            icon: "📡",
+            title: "Offline-First Architecture",
+            desc: "Monitors real-time connectivity with @react-native-community/netinfo, caches teams and favourites in AsyncStorage, displays an offline status banner, and automatically refreshes data upon reconnection."
+          },
+          {
+            icon: "🔐",
+            title: "Secure Authentication",
+            desc: "Implements form validation (React Hook Form + Zod) with DummyJSON API integration and stores auth tokens securely in Android Keystore / iOS Keychain (react-native-keychain)."
+          },
+          {
+            icon: "🧭",
+            title: "Typed Navigation & State",
+            desc: "Uses Redux Toolkit (createAsyncThunk) for decoupled async state management and typed React Navigation stacks & bottom tabs (Details screen fetches data dynamically by itemId)."
+          },
+          {
+            icon: "✨",
+            title: "Polished UI & Animations",
+            desc: "Features centralized Light/Dark theme tokens (persisted across restarts), Feather icons, real-time team search, tabbed team details (About & Club Info), and spring-animated favourite toggles using React Native Reanimated."
+          },
+          {
+            icon: "✅",
+            title: "Quality & Testing",
+            desc: "Zero TypeScript/ESLint errors, backed by 6 Jest & React Native Testing Library test suites (unit + component tests)."
+          }
+        ],
+        techStack: [
+          {
+            category: "Mobile & Language",
+            items: ["React Native CLI", "TypeScript", "React Navigation", "Feather Icons"]
+          },
+          {
+            category: "State & Validation",
+            items: ["Redux Toolkit", "React Hook Form", "Zod"]
+          },
+          {
+            category: "Storage, Security & Network",
+            items: ["React Native Keychain", "AsyncStorage", "NetInfo", "TheSportsDB API", "DummyJSON API"]
+          },
+          {
+            category: "Animations & Testing",
+            items: ["React Native Reanimated", "Jest", "React Native Testing Library"]
+          }
+        ],
+        highlights: [
+          "Built a production-structured React Native (CLI) & TypeScript mobile app with a feature-based architecture.",
+          "Engineered offline-first caching using NetInfo and AsyncStorage with automatic data refresh upon reconnection.",
+          "Implemented secure authentication with React Hook Form, Zod, and Android Keystore / iOS Keychain token storage.",
+          "Configured Redux Toolkit (createAsyncThunk) and typed React Navigation stacks & bottom tabs with dynamic itemId routing.",
+          "Added persisted Light/Dark theme tokens and spring-animated favourite toggles with React Native Reanimated, backed by 6 Jest + RNTL test suites."
+        ]
+      }
+    },
+    {
       id: "lakeesha-pos",
       title: "Lakeesha Super Center – Modern POS & Inventory System",
       category: "Web",
@@ -390,7 +459,13 @@ export default function Projects() {
     }
   ];
 
-  const categories = ["All", "Web", "System"];
+  const categories = ["All", "Web", "Mobile", "System"];
+  const categoryLabels = {
+    All: "All Projects",
+    Web: "Web Applications",
+    Mobile: "Mobile Apps",
+    System: "Systems & Robotics",
+  };
 
   const filteredProjects = projectsData.filter(
     (p) => filter === "All" || p.category === filter
@@ -419,7 +494,7 @@ export default function Projects() {
               className={`filter-btn ${filter === cat ? "active" : ""}`}
               onClick={() => setFilter(cat)}
             >
-              {cat === "All" ? "All Projects" : cat === "Web" ? "Web Applications" : "Systems & Robotics"}
+              {categoryLabels[cat] || cat}
             </button>
           ))}
         </div>
