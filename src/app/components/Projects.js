@@ -107,6 +107,144 @@ export default function Projects() {
       }
     },
     {
+      id: "swiftdrop",
+      title: "SwiftDrop — Microservices Courier & Parcel Management Platform",
+      category: "Web",
+      categoryLabel: "GROUP PROJECT · MICROSERVICES & FULL-STACK LOGISTICS",
+      description: "An enterprise full-stack logistics platform built with Java Spring Boot, React, PostgreSQL, RabbitMQ, and Docker. Engineered the Courier Dispatch Console, Proof of Delivery (PoD) workflow, and live parcel tracking integration with role-based JWT security.",
+      tags: ["Java 21", "Spring Boot", "React", "Tailwind CSS", "PostgreSQL", "RabbitMQ", "Docker", "Nginx", "Swagger/OpenAPI"],
+      github: "https://github.com/sal-hir/eadProject",
+      gradient: "linear-gradient(135deg, #1e293b 0%, #f59e0b 100%)",
+      glyph: "📦",
+      image: "/swiftdrop.jpg",
+      accent: "var(--emerald)",
+      details: {
+        subtitle: "Group Project · Role: Full-Stack Developer (Courier Operations & Tracking Integration)",
+        overview: "SwiftDrop is a containerized microservices platform designed to streamline end-to-end parcel logistics across customers, e-commerce merchants, dispatchers, and delivery couriers. The system decouples booking, dynamic pricing, dispatching, courier execution, live tracking, and event-driven notifications into independent Spring Boot and Node.js services.",
+        features: [
+          {
+            icon: "🚚",
+            title: "Courier Dispatch Console & Task Board",
+            desc: "Built a responsive React portal enabling couriers to view assigned deliveries, filter tasks by delivery stage, and toggle live duty availability (Available for Orders / Off Duty)."
+          },
+          {
+            icon: "📸",
+            title: "Delivery Progression & Proof of Delivery (PoD)",
+            desc: "Implemented a forward-only state transition workflow (Pending Pickup → Picked Up → In Transit → Out for Delivery → Delivered / Failed) with photo PoD uploads, delivery notes, and failure reason logging."
+          },
+          {
+            icon: "🔐",
+            title: "Backend APIs & Data Persistence",
+            desc: "Developed and secured REST endpoints (GET /api/v1/parcels/assigned, PATCH /api/v1/parcels/{parcelId}/status) with JWT Role-Based Access Control (RBAC), persisting live parcel states and immutable timestamped records in PostgreSQL (parcel_status_history)."
+          },
+          {
+            icon: "📡",
+            title: "Resilient Public Tracking & Async Events",
+            desc: "Engineered a resilient fallback mechanism in the public tracking client to serve real-time milestone timelines directly from parcel-service, while publishing PARCEL_STATUS_UPDATED events to RabbitMQ for asynchronous notifications."
+          },
+          {
+            icon: "🛡️",
+            title: "Strict State Transition Validation",
+            desc: "Prevents invalid backward status modifications (409 Conflict) while supporting real-time milestone auditing."
+          },
+          {
+            icon: "🐳",
+            title: "Containerized Deployment",
+            desc: "Orchestrated with Docker Compose and Nginx reverse proxy for seamless multi-service local and cloud execution."
+          }
+        ],
+        techStack: [
+          {
+            category: "Backend & Messaging",
+            items: ["Java 21", "Spring Boot", "Node.js", "RabbitMQ (Topic Exchanges & DLQ)", "JWT RBAC"]
+          },
+          {
+            category: "Frontend",
+            items: ["React", "Tailwind CSS"]
+          },
+          {
+            category: "Database",
+            items: ["PostgreSQL"]
+          },
+          {
+            category: "DevOps & API Docs",
+            items: ["Docker", "Docker Compose", "Nginx", "Swagger / OpenAPI"]
+          }
+        ],
+        highlights: [
+          "Group Project — Contributed as Full-Stack Developer focusing on Courier Operations & Tracking Integration.",
+          "Built the Courier Dispatch Console & Task Board in React with delivery stage filtering and live duty availability toggles.",
+          "Implemented forward-only PoD state transition workflows with photo uploads, delivery notes, and 409 Conflict validation.",
+          "Secured REST APIs with JWT RBAC and persisted immutable milestone histories in PostgreSQL (parcel_status_history).",
+          "Integrated RabbitMQ topic exchanges (swiftdrop.parcel.exchange) with Dead Letter Queue (DLQ) support and Docker/Nginx orchestration."
+        ]
+      }
+    },
+    {
+      id: "queueless",
+      title: "QueueLess – Smart Virtual Queue Management System",
+      category: "System",
+      categoryLabel: "GROUP PROJECT · DISTRIBUTED NETWORKING & JAVA NIO",
+      description: "A distributed Java-based virtual queue management system built with Java NIO, TCP Sockets, UDP Broadcast Discovery, and UDP Multicast. Enables customers to join service queues remotely, track live wait times, and receive instant token-call alerts via a modern Java Swing desktop interface.",
+      tags: ["Java 21", "Java NIO", "TCP Sockets", "UDP Broadcast", "UDP Multicast", "Java Swing (FlatLaf)", "Apache Maven", "JUnit 5"],
+      github: "https://github.com/Gajanthan23/QueueLess",
+      gradient: "linear-gradient(135deg, #0f172a 0%, #0284c7 100%)",
+      glyph: "📡",
+      image: "/queueless.jpg",
+      accent: "var(--secondary-light)",
+      details: {
+        subtitle: "Group Project · Role: UDP Multicast Announcements & Real-Time Notification Layer",
+        overview: "Traditional physical queues in banks, clinics, and service centers often cause crowded waiting areas and uncertainty around wait times. QueueLess solves this by digitizing the entire queuing workflow across a central server, customer client app, and staff counter dashboard—without requiring manual IP configuration.",
+        features: [
+          {
+            icon: "🔍",
+            title: "Zero-Config Server Discovery (UDP Broadcast)",
+            desc: "Clients automatically locate the active server on the local network without manual IP configuration."
+          },
+          {
+            icon: "⚡",
+            title: "High-Concurrency Central Server (Java NIO)",
+            desc: "Single-threaded Selector event loop managing concurrent TCP connections with newline-framed UTF-8 JSON messaging."
+          },
+          {
+            icon: "📢",
+            title: "Real-Time Token Announcements (UDP Multicast)",
+            desc: "Single-packet multicast broadcasting (230.0.0.1) delivering instant notifications (TOKEN_CALLED, COUNTER_ASSIGNED, QUEUE_ANNOUNCEMENT, TOKEN_SERVED, TOKEN_SKIPPED) to all waiting customers and display screens."
+          },
+          {
+            icon: "🧮",
+            title: "Thread-Safe Queue Engine",
+            desc: "Per-service FIFO queue management, sequential token generation, and dynamic wait-time estimation."
+          },
+          {
+            icon: "🖥️",
+            title: "Desktop GUI (Java Swing & FlatLaf)",
+            desc: "Dedicated Customer and Staff applications with live queue tracking and counter controls."
+          }
+        ],
+        techStack: [
+          {
+            category: "Core & Networking",
+            items: ["Java 21", "Java NIO (Selector)", "TCP Sockets", "UDP Broadcast", "UDP Multicast"]
+          },
+          {
+            category: "Desktop UI",
+            items: ["Java Swing", "FlatLaf"]
+          },
+          {
+            category: "Build & Testing",
+            items: ["Apache Maven", "JUnit 5"]
+          }
+        ],
+        highlights: [
+          "Group Project — Engineered the UDP Multicast distribution layer (MulticastPublisher, MulticastListener, MulticastConfig) for scalable, low-latency real-time notifications.",
+          "Built a zero-dependency UTF-8 JSON announcement protocol (AnnouncementMessage, AnnouncementType) with token- and service-level subscription filtering.",
+          "Implemented multi-interface IPv4 auto-detection and integrated real-time announcement listeners into CustomerClient.",
+          "Backed the multicast notification layer with automated JUnit 5 unit and integration tests."
+        ]
+      }
+    },
+    {
       id: "lakeesha-pos",
       title: "Lakeesha Super Center – Modern POS & Inventory System",
       category: "Web",
