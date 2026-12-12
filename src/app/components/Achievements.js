@@ -4,19 +4,73 @@ export default function Achievements() {
   const achievements = [
     {
       id: "cre8x",
-      year: "2025",
-      badge: "FINALIST",
+      year: "2026",
+      badge: "TOP 10 FINALIST",
       badgeColor: "var(--primary-light)",
-      event: "Cre8X 3.0 — Inter-University UI/UX Design Competition",
-      organizer: "Faculty of Computing · General Sir John Kotelawala Defence University",
+      event: "Cre8X 3.0 — Oracle Challenge",
+      organizer: "National-Level Inter-University UI/UX Designathon · Team Sputnik",
       description:
-        "Recognized as a Finalist team at Cre8X 3.0, an inter-university UI/UX design competition hosted by KDU. Competed against top design teams from universities across Sri Lanka, showcasing innovative user experience design solutions.",
+        "Selected among the Top 10 teams out of 50 teams at a national-level inter-university UI/UX Designathon. Collaborated with Team Sputnik to develop and pitch an innovative UI/UX solution at the Grand Finale.",
       images: [
         { src: "/cre8x-award1.jpg", alt: "Receiving the Cre8X 3.0 Finalist recognition award on stage" },
         { src: "/cre8x-award2.jpg", alt: "Cre8X 3.0 Finalist team group photo on stage" },
       ],
-      tags: ["UI/UX Design", "Inter-University", "Team Project", "Figma", "Prototyping"],
+      tags: ["UI/UX Design", "Top 10 / 50 Teams", "Team Sputnik", "Figma", "Grand Finale"],
       icon: "🏆",
+    },
+  ];
+
+  const leadership = [
+    {
+      year: "2026",
+      role: "DELEGATE",
+      title: "Bashaway '26 — SLIIT FOSS Community",
+      desc: "Competed in a live inter-university Bash scripting and automation challenge. Collaborated with Team Sputnik to engineer POSIX-compliant shell scripts for automated text parsing and system tasks.",
+      tags: ["Bash Scripting", "POSIX Shell", "Automation", "Team Sputnik"],
+      icon: "💻",
+    },
+    {
+      year: "2026",
+      role: "VOLUNTEER",
+      title: "Company Coordinator — FIT Future Careers",
+      desc: "Coordinated with corporate partners and tech industry delegates to manage interview logistics, company booths, and schedule arrangements for the annual faculty career fair.",
+      tags: ["Leadership", "Coordination", "Career Fair"],
+      icon: "🤝",
+    },
+    {
+      year: "2024",
+      role: "ACTIVE MEMBER",
+      title: "Drama Society — University of Moratuwa",
+      desc: "Collaborated with team members in organizing stage productions, annual theater festivals, and public performances, assisting in event logistics and backstage coordination.",
+      tags: ["Teamwork", "Event Logistics", "Theater"],
+      icon: "🎭",
+    },
+  ];
+
+  const certificates = [
+    {
+      title: "Software Engineer",
+      issuer: "HackerRank",
+      date: "Jul 2026",
+      icon: "🏅",
+    },
+    {
+      title: "Docker Training Course",
+      issuer: "KodeKloud",
+      date: "Mar 2026",
+      icon: "🐳",
+    },
+    {
+      title: "AI/ML Engineer (Stage 1)",
+      issuer: "Centre for Open and Distance Education, SLIIT",
+      date: "Jul 2025",
+      icon: "🤖",
+    },
+    {
+      title: "Introduction to Front-End Development",
+      issuer: "Meta (Coursera)",
+      date: "Apr 2025",
+      icon: "⚛️",
     },
   ];
 
@@ -79,6 +133,54 @@ export default function Achievements() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Leadership & Extracurricular Activities */}
+        <div className="ach-sub-section rv">
+          <div className="ach-sub-head">
+            <span className="label label-cyan">LEADERSHIP &amp; EXTRACURRICULAR</span>
+            <h3 className="ach-sub-title">Community, Competitions &amp; Volunteering</h3>
+          </div>
+          <div className="leadership-grid">
+            {leadership.map((item, idx) => (
+              <div key={idx} className="lead-card">
+                <div className="lead-top">
+                  <span className="lead-icon">{item.icon}</span>
+                  <div className="lead-meta">
+                    <span className="lead-role">{item.role}</span>
+                    <span className="lead-year">{item.year}</span>
+                  </div>
+                </div>
+                <h4 className="lead-title">{item.title}</h4>
+                <p className="lead-desc">{item.desc}</p>
+                <div className="ach-tags">
+                  {item.tags.map((tag, tIdx) => (
+                    <span key={tIdx} className="ach-tag">{tag}</span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Certificates */}
+        <div className="ach-sub-section rv">
+          <div className="ach-sub-head">
+            <span className="label label-violet">VERIFIED CREDENTIALS</span>
+            <h3 className="ach-sub-title">Certifications &amp; Training</h3>
+          </div>
+          <div className="certs-grid">
+            {certificates.map((cert, idx) => (
+              <div key={idx} className="cert-card">
+                <span className="cert-icon">{cert.icon}</span>
+                <div className="cert-body">
+                  <div className="cert-title">{cert.title}</div>
+                  <div className="cert-issuer">{cert.issuer}</div>
+                </div>
+                <span className="cert-date">{cert.date}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 
@@ -292,6 +394,142 @@ export default function Achievements() {
           .ach-img-0 {
             grid-column: auto;
           }
+        }
+
+        .ach-sub-section {
+          margin-top: 3.5rem;
+        }
+
+        .ach-sub-head {
+          margin-bottom: 1.5rem;
+        }
+
+        .ach-sub-title {
+          font-family: var(--font-heading);
+          font-size: 1.35rem;
+          font-weight: 700;
+          color: var(--tx);
+          margin-top: 0.4rem;
+        }
+
+        .leadership-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+          gap: 1.5rem;
+        }
+
+        .lead-card {
+          background: var(--surf);
+          border: 1px solid var(--bdr);
+          border-radius: 18px;
+          padding: 1.5rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.75rem;
+          transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+        }
+
+        .lead-card:hover {
+          border-color: rgba(var(--cyan-rgb), 0.45);
+          transform: translateY(-3px);
+        }
+
+        .lead-top {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        .lead-icon {
+          font-size: 1.5rem;
+        }
+
+        .lead-meta {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
+
+        .lead-role {
+          font-family: var(--font-mono);
+          font-size: 0.68rem;
+          font-weight: 700;
+          letter-spacing: 0.08em;
+          color: var(--secondary-light);
+          border: 1px solid rgba(var(--cyan-rgb), 0.4);
+          padding: 0.2rem 0.55rem;
+          border-radius: 999px;
+        }
+
+        .lead-year {
+          font-family: var(--font-mono);
+          font-size: 0.75rem;
+          color: var(--tx3);
+        }
+
+        .lead-title {
+          font-family: var(--font-heading);
+          font-size: 1.08rem;
+          font-weight: 700;
+          color: var(--tx);
+        }
+
+        .lead-desc {
+          font-size: 0.9rem;
+          line-height: 1.6;
+          color: var(--tx2);
+          flex: 1;
+        }
+
+        .certs-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+          gap: 1.1rem;
+        }
+
+        .cert-card {
+          background: var(--surf);
+          border: 1px solid var(--bdr);
+          border-radius: 14px;
+          padding: 1.1rem 1.25rem;
+          display: flex;
+          align-items: center;
+          gap: 0.9rem;
+          transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+        }
+
+        .cert-card:hover {
+          border-color: rgba(var(--violet-rgb), 0.45);
+          transform: translateY(-2px);
+        }
+
+        .cert-icon {
+          font-size: 1.5rem;
+          flex-shrink: 0;
+        }
+
+        .cert-body {
+          flex: 1;
+          min-width: 0;
+        }
+
+        .cert-title {
+          font-weight: 700;
+          font-size: 0.95rem;
+          color: var(--tx);
+        }
+
+        .cert-issuer {
+          font-size: 0.8rem;
+          color: var(--tx2);
+          margin-top: 0.15rem;
+        }
+
+        .cert-date {
+          font-family: var(--font-mono);
+          font-size: 0.72rem;
+          color: var(--primary-light);
+          white-space: nowrap;
         }
       `}</style>
     </section>

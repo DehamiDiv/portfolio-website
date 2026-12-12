@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="wrap footer-inner">
         <div className="footer-brand">
           <div className="footer-logo">
-            <span className="f-badge">DD</span>
+            <img src="/logo.jpg" alt="DD Logo" className="f-badge" />
             <span className="f-name">DEHAMI DIVYANJALEE</span>
           </div>
           <p className="footer-tagline">
@@ -104,17 +104,13 @@ export default function Footer() {
         }
 
         .f-badge {
-          width: 32px;
-          height: 32px;
+          width: 34px;
+          height: 34px;
           border-radius: 9px;
-          background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-          color: #ffffff;
-          font-family: var(--font-heading);
-          font-weight: 800;
-          font-size: 0.85rem;
-          display: grid;
-          place-items: center;
+          object-fit: cover;
+          border: 1px solid rgba(var(--violet-rgb), 0.4);
           box-shadow: 0 4px 14px rgba(var(--violet-rgb), 0.35);
+          display: block;
         }
 
         .f-name {

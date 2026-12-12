@@ -3,36 +3,28 @@
 export default function Timeline() {
   const milestones = [
     {
-      year: "2025 — PRESENT",
-      badge: "CURRENT FOCUS",
+      year: "03/2024 — 12/2028",
+      badge: "CURRENT DEGREE",
       badgeColor: "var(--secondary-light)",
-      title: "Advanced Full-Stack & Next.js Specialization",
+      title: "BSc (Hons) in Information Technology",
       org: "3rd Year Undergraduate · University of Moratuwa",
-      desc: "Architecting cloud-native web applications, serverless route handlers, and AI integrations (OpenRouter & Gemini APIs). Specializing in Next.js App Router, edge database deployments (Supabase/PostgreSQL), and complex full-stack web platforms.",
-    },
-    {
-      year: "2024",
-      badge: "SYSTEMS & DB",
-      badgeColor: "var(--primary-light)",
-      title: "Database Modeling, MERN Architecture & IoT Systems",
-      org: "2nd Year Undergraduate · University of Moratuwa",
-      desc: "Engineered multi-tier full stack applications with React and MongoDB. Developed the Tasker smart rail delivery robot with Arduino Mega, ESP32 Wi-Fi modules, and custom PCB circuits.",
-    },
-    {
-      year: "2023",
-      badge: "FOUNDATIONS",
-      badgeColor: "var(--accent-light)",
-      title: "Algorithms, Data Structures & Object-Oriented Engineering",
-      org: "1st Year Undergraduate · Faculty of Information Tech",
-      desc: "Commenced BSc (Hons) in Information Technology. Mastered core software engineering fundamentals, algorithmic complexity analysis, clean coding practices, and modern JavaScript.",
+      desc: "Building a strong foundation in software engineering, full-stack web & mobile development, microservices architecture (Spring Boot, RabbitMQ, Docker), relational databases, and embedded IoT systems.",
     },
     {
       year: "2022",
-      badge: "MILESTONE",
+      badge: "A/L · ABB",
       badgeColor: "var(--emerald)",
-      title: "G.C.E. Advanced Level Examination",
-      org: "Engineering & IT Stream · Sri Lanka",
-      desc: "Excelled in the competitive G.C.E. A/L examination in the Physical Science/IT stream, gaining prestigious admission to the University of Moratuwa Faculty of Information Technology.",
+      title: "G.C.E. Advanced Level (A/L) — ABB",
+      org: "Southlands College, Galle",
+      desc: "Completed G.C.E. Advanced Level in the Physical Science stream (Combined Mathematics, Physics, Chemistry) with ABB results, earning admission to the University of Moratuwa.",
+    },
+    {
+      year: "2019",
+      badge: "O/L · 9 A's",
+      badgeColor: "var(--primary-light)",
+      title: "G.C.E. Ordinary Level (O/L) — 9 A's",
+      org: "Rippon Girls' College, Galle",
+      desc: "Achieved 9 A's in the G.C.E. Ordinary Level examination, building a strong analytical and academic foundation.",
     },
   ];
 

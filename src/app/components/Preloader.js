@@ -21,9 +21,7 @@ export default function Preloader() {
   return (
     <div className={`preloader-overlay${phase === "fading" ? " fading" : ""}`}>
       <div className="preloader-content">
-        <div className="preloader-logo">
-          <span>DD</span>
-        </div>
+        <img src="/logo.jpg" alt="DD Logo" className="preloader-logo-img" />
         <div className="preloader-text">DEHAMI DIVYANJALEE</div>
         <div className="preloader-bar">
           <div className="preloader-bar-fill"></div>
@@ -58,15 +56,13 @@ export default function Preloader() {
           gap: 1rem;
         }
 
-        .preloader-logo {
-          font-family: var(--font-heading);
-          font-size: 3.5rem;
-          font-weight: 900;
-          letter-spacing: -0.04em;
-          background: linear-gradient(135deg, var(--primary-light) 0%, var(--secondary-light) 100%);
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
-          filter: drop-shadow(0 0 20px rgba(var(--violet-rgb), 0.5));
+        .preloader-logo-img {
+          width: 78px;
+          height: 78px;
+          border-radius: 20px;
+          object-fit: cover;
+          border: 1.5px solid rgba(var(--violet-rgb), 0.5);
+          box-shadow: 0 0 28px rgba(var(--violet-rgb), 0.45);
           animation: plPulse 1.2s ease-in-out infinite;
         }
 

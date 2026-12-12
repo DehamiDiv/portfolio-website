@@ -4,9 +4,12 @@ export default function Skills() {
   const marqueeTech = [
     { name: "React.js", icon: "⚛️" },
     { name: "Next.js", icon: "▲" },
+    { name: "React Native", icon: "📱" },
     { name: "TypeScript", icon: "📘" },
     { name: "Java", icon: "☕" },
     { name: "Spring Boot", icon: "🍃" },
+    { name: "RabbitMQ", icon: "🐇" },
+    { name: "Docker", icon: "🐳" },
     { name: "MySQL", icon: "🐬" },
     { name: "JavaScript (ES6+)", icon: "💛" },
     { name: "Node.js", icon: "🟢" },
@@ -16,9 +19,13 @@ export default function Skills() {
     { name: "MongoDB", icon: "🍃" },
     { name: "Tailwind CSS", icon: "🌊" },
     { name: "Python", icon: "🐍" },
+    { name: "C / C++", icon: "⚙️" },
+    { name: "Bash", icon: "💻" },
     { name: "Prisma ORM", icon: "💎" },
+    { name: "Hibernate", icon: "🗄️" },
     { name: "Arduino & ESP32", icon: "🤖" },
     { name: "Git & GitHub", icon: "🐙" },
+    { name: "Figma", icon: "🎨" },
     { name: "Vercel Edge", icon: "🚀" },
   ];
 
@@ -26,9 +33,9 @@ export default function Skills() {
     {
       index: "01",
       accent: "cyan",
-      title: "Frontend Engineering",
-      desc: "Building intuitive, high-performance, and responsive user interfaces with server-side rendering, smooth micro-interactions, and component modularity.",
-      tools: ["React.js", "Next.js 14/15", "Vanilla CSS", "Tailwind CSS", "HTML5 Semantic", "State Management", "Responsive UI/UX"],
+      title: "Frontend & Mobile Engineering",
+      desc: "Building intuitive, high-performance, and responsive web and mobile interfaces with server-side rendering, smooth animations, and component modularity.",
+      tools: ["React.js", "Next.js", "React Native", "TypeScript", "Tailwind CSS", "HTML5 / CSS3", "Figma", "Adobe Photoshop"],
       glyph: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
           <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
@@ -40,9 +47,9 @@ export default function Skills() {
     {
       index: "02",
       accent: "violet",
-      title: "Backend & Cloud APIs",
-      desc: "Developing secure RESTful endpoints, Spring Boot services, edge route handlers, JWT authentication, and integrating cloud services with high throughput.",
-      tools: ["Spring Boot 3", "Java", "Node.js", "Express.js", "Spring Security", "JWT Auth", "Swagger / OpenAPI", "RESTful Architecture"],
+      title: "Backend, APIs & DevOps",
+      desc: "Developing secure RESTful endpoints, Spring Boot microservices, event-driven messaging, JWT/OAuth security, and containerized cloud deployments.",
+      tools: ["Spring Boot", "Spring Security", "Java", "Node.js", "Express.js", "RabbitMQ", "JWT & OAuth", "Docker", "Linux CLI / Bash", "Postman"],
       glyph: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
           <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
@@ -57,7 +64,7 @@ export default function Skills() {
       accent: "rose",
       title: "Databases & ORM",
       desc: "Designing normalized relational schemas, NoSQL document collections, transactional integrity, and querying via Spring Data JPA, Prisma, and native SQL.",
-      tools: ["MySQL 8.0", "PostgreSQL", "Supabase DB", "MongoDB", "Spring Data JPA", "Prisma ORM", "SQL Optimization", "Relational Modeling"],
+      tools: ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Supabase", "Prisma ORM", "Hibernate", "SQL Optimization"],
       glyph: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
           <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
@@ -69,9 +76,9 @@ export default function Skills() {
     {
       index: "04",
       accent: "emerald",
-      title: "Hardware, IoT & Embedded",
-      desc: "Engineering microcontroller robotics, wireless telemetry, sensor integrations, RFID security lockers, and embedded C++ programming.",
-      tools: ["Arduino Mega", "ESP32 Wi-Fi/BLE", "C++ / Embedded C", "EasyEDA PCB", "Ultrasonic Sensors", "RFID Modules", "IoT Web Supervisor"],
+      title: "Systems, IoT & Practices",
+      desc: "Engineering microcontroller robotics, low-level C/C++ systems, wireless telemetry, and collaborating with Agile/Scrum workflows.",
+      tools: ["C / C++", "Python", "Arduino & ESP32", "RFID & Sensors", "Git & GitHub", "Vercel & Render", "Agile / Scrum", "Technical Docs"],
       glyph: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
           <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>

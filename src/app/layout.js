@@ -1,4 +1,5 @@
 import "./globals.css";
+import StyledJsxRegistry from "./registry";
 
 export const metadata = {
   metadataBase: new URL("https://dehami-portfolio.vercel.app"),
@@ -8,7 +9,8 @@ export const metadata = {
   authors: [{ name: "Dehami Divyanjalee" }],
   creator: "Dehami Divyanjalee",
   icons: {
-    icon: "/favicon.ico",
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
   },
   openGraph: {
     title: "Dehami Divyanjalee — Portfolio",
@@ -56,7 +58,9 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <StyledJsxRegistry>{children}</StyledJsxRegistry>
+      </body>
     </html>
   );
 }

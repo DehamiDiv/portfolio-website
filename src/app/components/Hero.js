@@ -10,6 +10,7 @@ export default function Hero() {
   const [speed, setSpeed] = useState(120);
 
   const roles = [
+    "Software Engineering Intern",
     "IT Undergraduate",
     "Full-Stack Developer",
     "Cloud & API Architect",

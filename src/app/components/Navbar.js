@@ -91,7 +91,7 @@ export default function Navbar() {
       <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
         <div className="wrap nav-inner">
           <a href="#home" className="nav-logo" onClick={(e) => handleNavClick(e, "home")}>
-            <span className="logo-badge">DD</span>
+            <img src="/logo.jpg" alt="DD Logo" className="logo-badge" />
             <span className="logo-title">DEHAMI<span className="dot">.</span></span>
           </a>
 
@@ -204,17 +204,13 @@ export default function Navbar() {
           }
 
           .logo-badge {
-            width: 36px;
-            height: 36px;
+            width: 38px;
+            height: 38px;
             border-radius: 10px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: #ffffff;
-            font-family: var(--font-heading);
-            font-weight: 800;
-            font-size: 0.95rem;
-            display: grid;
-            place-items: center;
+            object-fit: cover;
+            border: 1px solid rgba(var(--violet-rgb), 0.45);
             box-shadow: 0 4px 16px rgba(var(--violet-rgb), 0.45);
+            display: block;
           }
 
           .logo-title {
